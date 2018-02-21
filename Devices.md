@@ -1,0 +1,15 @@
+# My personal home setup for home assistant.
+
+### Used Devices (so far):
+| Room | Device |  |  Price | Purchase Date | 
+| ---- | ------ | ---- | ----- | ------------- |
+| Office | Raspberry Pie | ![RaspberryPi](https://library.ucr.edu/sites/default/files/styles/event_node/public/event-images/Raspberry%20Pi.png?itok=XcAcb8DE) | €30.19  | 2016/10/05|
+| Office | Airlux | ![Airlux](https://i.ebayimg.com/images/g/T7IAAOSw~fpZukdO/s-l200.jpg) | €6.88 (Ebay.com) | 2017/12/17|
+| Office | BroadLink Mini 3| ![BroadLink](https://i.ebayimg.com/images/g/rcQAAOSwuD9ZztJp/s-l200.jpg) | €9.89 (Ebay.com) | 2017/12/04 |
+| Office | Sonoff Touch| ![Sonoff Touch](https://i.ebayimg.com/images/g/CQMAAOSw3v5YpuaK/s-l200.jpg) | €10.08 (Cafago.com) | 2017/12/19|
+| Office | Google Home Mini | ![Google Home](https://i.ebayimg.com/thumbs/images/g/HxQAAOSwHo5aYPu3/s-l200.jpg) | £49.00 (Google Store) | 2017/12/25|
+| Office | Google Chromecast Gen1| ![Google Chromecast Gen1](https://i.ebayimg.com/thumbs/images/g/x-EAAOSwtBdaeLc4/s-l200.jpg) | €10.00 (2nd Hand) | 2018/02/21|
+| Office | Router| ![Router](https://cloudinary-a.akamaihd.net/bountysource/image/upload/d_noaoqqwxegvmulwus0un.png,c_pad,w_200,h_200,b_white/crokdfqxdewpdv8ysgn3.jpg) | €30.00 (2nd Hand) | 2018/02/21|
+| Office | Hisense H39N2110C | ![Hisense TV](http://arabic.people.com.cn/NMediaFile/2015/0601/FOREIGN201506011656000442786337970.jpg) | (N/A) | 2017/12/25|
+| Living Room | LG 42 LS 5600 | ![LG TV](https://botw-pd.s3.amazonaws.com/styles/logo-thumbnail/s3/022015/lg_new_logo_25015.png?itok=jVtRnMcd) | (N/A) | (N/A) |
+| Living Room | Google Chromecast Gen2 | ![Google Chromecast Gen2](https://i.ebayimg.com/thumbs/images/g/bNAAAOSwED5ZyMJH/s-l200.jpg) | €39.00 | 2017/12/25|
