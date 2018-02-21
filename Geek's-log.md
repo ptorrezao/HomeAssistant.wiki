@@ -8,7 +8,7 @@ Hi, here is the changes so far.
 ------------------------
 
 ### 2018/02/14 - Add Arilux LC01 Module/Add Automations
-![Home](docs/20180214.gif)
+![Home](https://github.com/ptorrezao/homeassistant/raw/master/docs/20180214.gif)
 
 UI Changes on following card:
 
