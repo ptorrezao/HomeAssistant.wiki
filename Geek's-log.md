@@ -1,7 +1,8 @@
 Hi, here is the changes so far.
 
 ### 2018/02/24 - Add Sonnoff Basic on DeskLight
-
+ - Edit Automation
+	- Sleep and Shutdown call the service turn off for group
 ------------------------
 ### 2018/02/20 - Add Automations
 
