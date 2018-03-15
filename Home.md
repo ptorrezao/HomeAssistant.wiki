@@ -14,3 +14,4 @@
 | Office | Hisense H39N2110C | ![Hisense TV](http://arabic.people.com.cn/NMediaFile/2015/0601/FOREIGN201506011656000442786337970.jpg) | (N/A) | 2017/12/25|
 | Living Room | LG 42 LS 5600 | ![LG TV](https://botw-pd.s3.amazonaws.com/styles/logo-thumbnail/s3/022015/lg_new_logo_25015.png?itok=jVtRnMcd) | (N/A) | (N/A) |
 | Living Room | Google Chromecast Gen2 | ![Google Chromecast Gen2](https://i.ebayimg.com/thumbs/images/g/bNAAAOSwED5ZyMJH/s-l200.jpg) | €39.00 | 2017/12/25|
+| Nursery | YSA CIPC-GC13H | ![YSA CIPC-GC13H](https://gloimg.gbtcdn.com/gb/pdm-provider-img/straight-product-img/20171020/T010388/T0103880062/goods-goods_thumb_220/1508473386328808934.jpg) | €24.92 | 2018/03/05|
