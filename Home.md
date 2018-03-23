@@ -1,10 +1,15 @@
 # Geek's log
 Hi, here is the changes so far.
 
+### 2018/03/23 - Add Camera to Nursery
+ - Restructure some Components
+ - Put HA in Docker Container
+------------------------
+
 ### 2018/03/14 - Add Camera to Nursery
  - Add Camera
  - Install FFMpeg
-![Home](https://github.com/ptorrezao/homeassistant/blob/master/docs/20180314_Nursery.jpg?raw=true)
+![Home](https://raw.githubusercontent.com/ptorrezao/homeassistant/1c29c92bc0a65ad937f0e996bdf9a490fa38c2c0/docs/20180314_Nursery.jpg)
 ------------------------
 ### 2018/02/24 - Add Sonoff Basic on DeskLight
  - Edit Automation
@@ -19,7 +24,7 @@ Hi, here is the changes so far.
 ------------------------
 
 ### 2018/02/14 - Add Arilux LC01 Module/Add Automations
-![Home](https://github.com/ptorrezao/homeassistant/raw/master/docs/20180214.gif)
+![Home](https://github.com/ptorrezao/homeassistant/blob/1c29c92bc0a65ad937f0e996bdf9a490fa38c2c0/docs/20180214.gif?raw=true)
 
 UI Changes on following card:
 
