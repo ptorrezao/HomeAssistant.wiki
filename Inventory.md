@@ -3,7 +3,7 @@
 ### Used Devices (so far):
 | Room | Device |  |  Price | Purchase Date | 
 | ---- | ------ | ---- | ----- | ------------- |
-| Office | Raspberry Pie | ![RaspberryPi](https://library.ucr.edu/sites/default/files/styles/event_node/public/event-images/Raspberry%20Pi.png?itok=XcAcb8DE) | €30.19  | 2016/10/05|
+| Attic| Old Workstation | | €0  | 2018/03/23|
 | Office | Airlux | ![Airlux](https://i.ebayimg.com/images/g/T7IAAOSw~fpZukdO/s-l200.jpg) | €6.88 (Ebay.com) | 2017/12/17|
 | Office | BroadLink Mini 3| ![BroadLink](https://i.ebayimg.com/images/g/rcQAAOSwuD9ZztJp/s-l200.jpg) | €9.89 (Ebay.com) | 2017/12/04 |
 | Office | Sonoff Touch| ![Sonoff Touch](https://i.ebayimg.com/images/g/CQMAAOSw3v5YpuaK/s-l200.jpg) | €10.08 (Cafago.com) | 2017/12/19|
