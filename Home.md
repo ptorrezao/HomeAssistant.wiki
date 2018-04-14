@@ -1,6 +1,11 @@
 # Geek's log
 Hi, here is the changes so far.
 
+### 2018/04/14 - No Changes on the HA, but a revolution on the Infrastructure
+ - Prepared an Old-"ish" PC to act as Server (for all network)
+ - Run Docker as Swarm
+ - Reconfigure the keys
+
 ### 2018/03/23 - Add Camera to Nursery
  - Restructure some Components
  - Put HA in Docker Container
