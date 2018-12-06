@@ -1,6 +1,19 @@
 # Geek's log
 Hi, here is the changes so far.
 
+### 2018/12/06 - Bulk update of multiple stuff
+ - Add Device Tracker via MQTT
+ - Reconfigure MQTT topics on Sonoff Cabinet Lights
+ - Add Sonoff for Christmas Light
+ - Add IPMA Weather Forecast
+ - Add a Yeelight on Nursery
+ - Add a Yeelight on Office
+ - Add a NodeMCU on Office
+ - Add Scenes (Work/Game/Romantic)
+ - Configure Office TV Script (Turn off and On)
+ - Configure Office TV Card
+ - Move Some automations for Node-Red
+------------------------
 ### 2018/04/14 - No Changes on the HA, but a revolution on the Infrastructure
  - Prepared an Old-"ish" PC to act as Server (for all network)
  - Run Docker as Swarm
