@@ -1,6 +1,14 @@
 # Geek's log
 Hi, here is the changes so far.
 
+### 2020/12/31 - Long Time without an update but here goes a quick list
+ - Upgrade Version to 2020.12.1
+ - Add Xiaomi BLE Devices for Temp Monotoring 
+ - Refactor LoveLace with help of HACS and some custom cards
+ - Add Xiaomi STYJ02YM Vaccum
+ - Change the Docker Compose to have access to HOST 
+ - Add a Reverse Proxy as Container to Expose it on the network behind the Traefik
+
 ### 2018/12/06 - Bulk update of multiple stuff
  - Add Device Tracker via MQTT
  - Reconfigure MQTT topics on Sonoff Cabinet Lights
